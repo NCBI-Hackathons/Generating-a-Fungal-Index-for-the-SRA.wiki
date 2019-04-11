@@ -3,4 +3,20 @@
 [Where to find output files]
 [description of output files]
 
-[How to load Jupyter - using Jupyter for this project / proposed patterns]
+# Explore the output files with a Jupyter Notebook
+
+## Install jupyter
+
+See instructions [here](https://jupyter.org/install):
+
+`pip install jupyter`
+
+## Run Jupyter
+
+`jupyter notebook`
+
+## Load the notebook
+
+Click on the `ipynb` file
+
+# Proposed patterns
