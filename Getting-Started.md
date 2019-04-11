@@ -8,7 +8,7 @@
 
 # Explore the output files with a Jupyter Notebook
 
-## Install jupyter
+## Install Jupyter
 
 See instructions [here](https://jupyter.org/install):
 
@@ -20,4 +20,4 @@ See instructions [here](https://jupyter.org/install):
 
 ## Load the notebook
 
-Click on the `ipynb` file
+Click on the `ipynb` file you can retrieve from ...
