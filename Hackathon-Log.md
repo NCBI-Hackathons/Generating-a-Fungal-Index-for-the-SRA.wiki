@@ -2,8 +2,8 @@ A shared record of what we're doing -- Intended as a sort of "live feed" of resu
 
 # Pre-Event Activity: Thursday
 ## 02:45pm | Matt
-### Add initial content to wiki
+Add initial content to wiki
 # Monday
 ## time | Name
-### notes
+notes
 # Tuesday
