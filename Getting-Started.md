@@ -1,7 +1,10 @@
-[URL of Search UI - screenshot + instructions]
+# WebUI
 
-[Where to find output files]
-[description of output files]
+- what it does
+- how it does it
+- how to use it (URL of Search UI - screenshot + instructions)
+- where to find output files
+- description of output files
 
 # Explore the output files with a Jupyter Notebook
 
