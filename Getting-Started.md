@@ -21,7 +21,3 @@ See instructions [here](https://jupyter.org/install):
 ## Load the notebook
 
 Click on the `ipynb` file
-
-# Proposed patterns
-
-## Add a field
