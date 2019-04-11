@@ -7,8 +7,7 @@
 Template function
 
 ```python
-def field_name(id1, id2, length, score, length2, e_value, identities,gaps,
-strand):
+def field_name(id1, id2, length, score, length2, e_value, identities, gaps, strand):
   """ Describe """
   field_value = ...
   return field_value
