@@ -1,8 +1,9 @@
 # WebUI
-
+## Input
 - what it does
 - how it does it
 - how to use it (URL of Search UI - screenshot + instructions)
+## Output
 - where to find output files
 - description of output files
 
