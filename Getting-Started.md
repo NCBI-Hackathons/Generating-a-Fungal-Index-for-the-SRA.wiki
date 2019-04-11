@@ -23,3 +23,5 @@ See instructions [here](https://jupyter.org/install):
 Click on the `ipynb` file
 
 # Proposed patterns
+
+## Add a field
