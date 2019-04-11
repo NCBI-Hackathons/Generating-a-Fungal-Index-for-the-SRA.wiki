@@ -1,4 +1,4 @@
-[current index description -- ie description of current output file]
+[current index description -- link to: https://github.com/NCBI-Hackathons/Generating-a-Fungal-Index-for-the-SRA/wiki/Getting-Started#output]
 
 [link to virus discover example]
 
