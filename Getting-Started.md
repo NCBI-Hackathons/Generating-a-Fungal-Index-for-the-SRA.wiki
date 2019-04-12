@@ -35,7 +35,7 @@ Length=777
 
 # Explore the distributed BLAST output
 
-The BLAST output file can be explored with the [provided Jupyter Notebook]().
+The BLAST output file can be explored with the **TODO ADD URL** [provided Jupyter Notebook]().
 
 To install and run Jupyter locally, see [here](https://jupyter.org/install):
 
