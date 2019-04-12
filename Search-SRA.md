@@ -1,6 +1,10 @@
 # Overview
 
-You can now search the SRA, in real time. BLAST will be executed on a set of distributed computers. An web interface to this network is provided **TODO ADD LINK** [here](), and described below.
+The UI described below enables search of the SRA. BLAST will be executed on a network of distributed computers, to provide near-real time results.
+
+# Hackathon Dataset
+
+For the hackathon, we have only a subset of the SRA.  [describe]
 
 # WebUI
 
