@@ -2,7 +2,7 @@
 
 The UI described below enables search of the SRA. BLAST will be executed on a network of distributed computers, to provide near-real time results.
 
-# Hackathon Dataset
+## Hackathon Dataset
 
 For the hackathon, we have only a subset of the SRA.  [describe]
 
