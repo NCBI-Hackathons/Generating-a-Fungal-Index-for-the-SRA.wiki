@@ -11,6 +11,7 @@ There are a few things you'll want to set up on your machine to get started:
 * Install [Jupyter Notebook](https://jupyter.org/install)
 * Download SRA files
 * Clone Git Repo
+* Ideally 40GB or more of free disk space
 
 # WebUI
 
