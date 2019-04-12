@@ -38,7 +38,7 @@ Adding additional metadata or related data to the index can provide useful scien
 
 ## Implementation guidance
 
-The Jupyter notebook mentioned in the previous page loads the BLAST output as a Pandas dataframe. You can add columns to this dataframe by defining a function with such a signature:
+The Jupyter notebook mentioned above loads the BLAST output as a Pandas dataframe. You can add columns to this dataframe by defining a function with such a signature:
 
 ```python
 def custom_function(id1, id2, length, score, length2, e_value, identities, gaps, strand):
