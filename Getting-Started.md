@@ -9,7 +9,7 @@ First, a BLAST query has to be submitted from our **TODO FIX LINK** [web interfa
 There are a few things you'll want to set up on your machine to get started:
 * [Python](https://www.python.org/downloads/) (3.3 or greater; ideally 3.6 or greater) (you can manage different versions of Python easily with [pyenv](https://github.com/pyenv/pyenv/))
 * Install [Jupyter Notebook](https://jupyter.org/install)
-* Download SRA files 
+* Download the compressed SQLite3 database containing SRA metadata
 * Clone Git Repo
 * At least 40GB or more of free disk space
 
