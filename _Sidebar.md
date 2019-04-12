@@ -1,3 +1,6 @@
 - [Getting started](https://github.com/NCBI-Hackathons/Generating-a-Fungal-Index-for-the-SRA/wiki/Getting-Started)
 - [Search SRA](https://github.com/NCBI-Hackathons/Generating-a-Fungal-Index-for-the-SRA/wiki/Search-SRA)
 - [Explore BLAST output](https://github.com/NCBI-Hackathons/Generating-a-Fungal-Index-for-the-SRA/wiki/Explore-BLAST-output)
+- [Enhance the index](https://github.com/NCBI-Hackathons/Generating-a-Fungal-Index-for-the-SRA/wiki/Enhancing-the-Index)
+- [Resources](https://github.com/NCBI-Hackathons/Generating-a-Fungal-Index-for-the-SRA/wiki/Resources)
+- [Hackathon log](https://github.com/NCBI-Hackathons/Generating-a-Fungal-Index-for-the-SRA/wiki/Hackathon-Log)
