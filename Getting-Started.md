@@ -4,6 +4,14 @@
 
 First, a BLAST query has to be submitted from our **TODO FIX LINK** [web interface]() (see [here](https://github.com/NCBI-Hackathons/Generating-a-Fungal-Index-for-the-SRA/wiki/Getting-Started/webui)). Once the query is complete, a result file will be provided. This result file can be [loaded and explored with a Jupyter Notebook](https://github.com/NCBI-Hackathons/Generating-a-Fungal-Index-for-the-SRA/wiki/Getting-Started/explore-the-distributed-blast-output). You can then [enhance it by adding metadata](https://github.com/NCBI-Hackathons/Generating-a-Fungal-Index-for-the-SRA/wiki/Enhancing-the-Index).
 
+# Getting Set up
+
+There are a few things you'll want to set up on your machine to get started:
+* [Python](https://www.python.org/downloads/) (v3.3 or greater; ideally 3.6 or greater)
+* Install [Jupyter Notebook](https://jupyter.org/install)
+* Download SRA files
+* Clone Git Repo
+
 # WebUI
 
 ## Input
