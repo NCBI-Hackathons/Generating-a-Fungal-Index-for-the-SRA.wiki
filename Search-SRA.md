@@ -27,7 +27,7 @@ The result file can be downloaded **TODO: HOW?**. It contains what you would exp
 These values are extracted from the regular BLAST output by a parser. Below, the extracted field names added between round brackets and suffixed with a colon:
 
 ```
-> (id1:)DRR001369.139710 (id2:)GEKBKKN08JJ5PQ length=(length:)777
+> [id1]DRR001369.139710[/id1] [id2]GEKBKKN08JJ5PQ[/id2] length=[length]777[/length]
 Length=777
 
  Score = [score]1376 bits ([length2]745),  Expect = [e_value]0.0
