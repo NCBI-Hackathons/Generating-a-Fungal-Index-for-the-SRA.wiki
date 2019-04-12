@@ -1,0 +1,30 @@
+
+# WebUI
+
+General workflow: First, a BLAST query has to be submitted from our **TODO FIX LINK** [web interface]() (see [here](https://github.com/NCBI-Hackathons/Generating-a-Fungal-Index-for-the-SRA/wiki/Getting-Started/webui)). Once the query is complete, a result file will be provided. This result file can be [loaded and explored with a Jupyter Notebook](https://github.com/NCBI-Hackathons/Generating-a-Fungal-Index-for-the-SRA/wiki/Getting-Started/explore-the-distributed-blast-output). You can then [enhance it by adding metadata](https://github.com/NCBI-Hackathons/Generating-a-Fungal-Index-for-the-SRA/wiki/Enhancing-the-Index).
+## Input
+
+- **TODO what it does**
+- **TODO how it does it**
+- **TODO how to use it (URL of Search UI - screenshot + instructions)**
+
+## Output
+
+The result file can be downloaded **TODO: HOW?**. It contains what you would expect from a BLAST output, except the alignments themselves, namely:
+
+- matching sequence identifiers
+- length
+- score
+- e-value, identity
+- number of gaps, strand, etc.
+
+These values are extracted from the regular BLAST output by **TODO FIX LINK** [a parser](). Here's an excerpt of a typical BLASTN output, with the extracted field names added between round brackets and suffixed with a colon:
+
+```
+> (id1:)DRR001369.139710 (id2:)GEKBKKN08JJ5PQ length=(length:)777
+Length=777
+
+ Score = (score:)1376 bits ((length2:)745),  Expect = (e_value:)0.0
+ Identities = (identities:)745/745 (100%), (gaps:)Gaps = 0/745 (0%)
+ Strand=(strand:)Plus/Plus
+```
