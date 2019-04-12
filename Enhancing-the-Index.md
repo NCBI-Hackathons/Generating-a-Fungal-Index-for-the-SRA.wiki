@@ -34,11 +34,26 @@ It may be useful to enrich this index with metadata and/or related data.  For in
 
 # Enriching the Index
 
-## Template function
+**TODO Add scientific context**:
+
+- get SRA metadata
+- connect with other data sources
+
+## Implementation details
+
+The Jupyter notebook mentioned in the previous page loads the BLAST output as a Pandas dataframe. You can add columns to this dataframe by defining a function with such a signature:
 
 ```python
-def field_name(id1, id2, length, score, length2, e_value, identities, gaps, strand):
+def custom_function(id1, id2, length, score, length2, e_value, identities, gaps, strand):
   """ Describe """
-  field_value = ...
-  return field_value
+  custom_field_value = ...
+  return custom_field_value
 ```
+
+Once defined, this function can be _applied_ to the dataframe and will appear as a new column:
+
+```
+blast_output['custom_field'] = blast_output.apply(lambda x: custom_function(parameters), axis=1)
+```
+
+See the Jupyter notebook for an example.
