@@ -1,6 +1,6 @@
-# General workflow
+# Overview
 
-First, a BLAST query has to be submitted from our **TODO FIX LINK** [web interface]() (see [here](https://github.com/NCBI-Hackathons/Generating-a-Fungal-Index-for-the-SRA/wiki/Getting-Started/webui)). Once the query is complete, a result file will be provided. This result file can be [loaded and explored with a Jupyter Notebook](https://github.com/NCBI-Hackathons/Generating-a-Fungal-Index-for-the-SRA/wiki/Getting-Started/explore-the-distributed-blast-output). You can then [enhance it by adding metadata](https://github.com/NCBI-Hackathons/Generating-a-Fungal-Index-for-the-SRA/wiki/Enhancing-the-Index).
+[to come]
 
 # WebUI
 
