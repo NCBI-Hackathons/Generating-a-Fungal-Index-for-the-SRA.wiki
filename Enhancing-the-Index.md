@@ -56,4 +56,4 @@ Once defined, this function can be _applied_ to the dataframe and will appear as
 blast_output['custom_field'] = blast_output.apply(lambda x: custom_function(parameters), axis=1)
 ```
 
-See the Jupyter notebook for an example.
+See the provided Jupyter notebook for an example, [Explore BLAST output.ipynb]().**TODO ADD URL** 
