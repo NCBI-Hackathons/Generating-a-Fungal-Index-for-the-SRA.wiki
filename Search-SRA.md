@@ -24,7 +24,7 @@ The result file can be downloaded **TODO: HOW?**. It contains what you would exp
 - e-value, identity
 - number of gaps, strand, etc.
 
-These values are extracted from the regular BLAST output by a parser. Here's an excerpt of a typical BLASTN output, with the extracted field names added between round brackets and suffixed with a colon:
+These values are extracted from the regular BLAST output by a parser. Below, the extracted field names added between round brackets and suffixed with a colon:
 
 ```
 > (id1:)DRR001369.139710 (id2:)GEKBKKN08JJ5PQ length=(length:)777
@@ -34,3 +34,10 @@ Length=777
  Identities = (identities:)745/745 (100%), (gaps:)Gaps = 0/745 (0%)
  Strand=(strand:)Plus/Plus
 ```
+
+- `id1`: `DRR001369.139710`
+- `id2`: `GEKBKKN08JJ5PQ`
+- `length`: `777`
+- `identities`: `745/745`
+- `gaps`: `0/745`
+- `strand`: `Plus/Plus`
