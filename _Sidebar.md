@@ -1,0 +1,1 @@
+- [Getting started](https://github.com/NCBI-Hackathons/Generating-a-Fungal-Index-for-the-SRA/wiki/Getting-Started)
