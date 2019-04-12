@@ -1,10 +1,10 @@
-# Overview
-[to come] 
-
 # Agenda
 1. Introductions
 1. Set up
 1. Walkthrough / Demo
+    1. Searching the SRA
+    1. Exploring Results
+    1. Enhancing the Search Index
 1. Discuss goals for the day
 1. _Make stuff_
 
