@@ -34,10 +34,7 @@ It may be useful to enrich this index with metadata and/or related data.  For in
 
 # Enriching the Index
 
-**TODO Add scientific context**:
-
-- get SRA metadata
-- connect with other data sources
+Adding additional metadata or related data to the index can provide useful scientific context to the search results.  It's possible to add fields to the index from SRA metadata, and/or via connection to other data sources.
 
 ## Implementation details
 
