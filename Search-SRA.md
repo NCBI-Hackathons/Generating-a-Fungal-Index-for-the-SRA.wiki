@@ -27,12 +27,14 @@ The result file can be downloaded **TODO: HOW?**. It contains what you would exp
 These values are extracted from the regular BLAST output by a parser. Below, the extracted field names added between round brackets and suffixed with a colon:
 
 ```
+[...]
 > [id1]DRR001369.139710[/id1] [id2]GEKBKKN08JJ5PQ[/id2] length=[length]777[/length]
 Length=777
 
- Score = [score]1376 bits ([length2]745),  Expect = [e_value]0.0
- Identities = [identities]745/745 (100%), [gaps]Gaps = 0/745 (0%)
- Strand=[strand]Plus/Plus
+ Score = [score]1376[/score] bits ([length2]745[/length2]),  Expect = [e_value]0.0[/e_value]
+ Identities = [identities]745/745[/identities] (100%), [gaps]Gaps[/gaps] = 0/745 (0%)
+ Strand=[strand]Plus/Plus[/strand]
+[...]
 ```
 
 Would be parsed as:
