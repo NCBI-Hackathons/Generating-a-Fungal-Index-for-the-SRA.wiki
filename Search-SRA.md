@@ -24,7 +24,7 @@ The result file can be downloaded **TODO: HOW?**. It contains what you would exp
 - e-value, identity
 - number of gaps, strand, etc.
 
-These values are extracted from the regular BLAST output by a parser. Below, the extracted field names are between square brackets:
+These values are extracted from the regular BLAST output by **TODO ADD LINK** [a parser](). Below, the extracted field names are between square brackets:
 
 ```
 [...]
