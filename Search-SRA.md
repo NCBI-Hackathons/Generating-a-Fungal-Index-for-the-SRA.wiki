@@ -35,6 +35,8 @@ Length=777
  Strand=(strand:)Plus/Plus
 ```
 
+Would be parsed as:
+
 - `id1`: `DRR001369.139710`
 - `id2`: `GEKBKKN08JJ5PQ`
 - `length`: `777`
