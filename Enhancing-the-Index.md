@@ -34,9 +34,9 @@ It may be useful to enrich this index with metadata and/or related data.  For in
 
 # Enriching the Index
 
-Adding additional metadata or related data to the index can provide useful scientific context to the search results.  It's possible to add fields to the index from SRA metadata, and/or via connection to other data sources.
+Adding additional metadata or related data to the index can provide useful scientific context to the search results.  It's possible to add fields to the index from SRA metadata, and/or via connection to other data sources. See the provided Jupyter notebook for details: [Explore BLAST output.ipynb]().**TODO ADD URL** 
 
-## Implementation details
+## Implementation guidance
 
 The Jupyter notebook mentioned in the previous page loads the BLAST output as a Pandas dataframe. You can add columns to this dataframe by defining a function with such a signature:
 
@@ -52,5 +52,3 @@ Once defined, this function can be _applied_ to the dataframe and will appear as
 ```
 blast_output['custom_field'] = blast_output.apply(lambda x: custom_function(parameters), axis=1)
 ```
-
-See the provided Jupyter notebook for an example, [Explore BLAST output.ipynb]().**TODO ADD URL** 
