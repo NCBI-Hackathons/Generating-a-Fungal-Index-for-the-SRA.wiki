@@ -1,24 +1,47 @@
+# Overview
+
+**TODO Add scientific context / introduction**
+
+First, a BLAST query has to be submitted from our **TODO FIX LINK** [web interface]() (see [here](https://github.com/NCBI-Hackathons/Generating-a-Fungal-Index-for-the-SRA/wiki/Getting-Started/webui)). Once the query is complete, a result file will be provided. This result file can be [loaded and explored with a Jupyter Notebook](https://github.com/NCBI-Hackathons/Generating-a-Fungal-Index-for-the-SRA/wiki/Getting-Started/explore-the-distributed-blast-output). You can then [enhance it by adding metadata](https://github.com/NCBI-Hackathons/Generating-a-Fungal-Index-for-the-SRA/wiki/Enhancing-the-Index).
+
 # WebUI
+
 ## Input
-- what it does
-- how it does it
-- how to use it (URL of Search UI - screenshot + instructions)
+
+- **TODO what it does**
+- **TODO how it does it**
+- **TODO how to use it (URL of Search UI - screenshot + instructions)**
+
 ## Output
-- where to find output files
-- description of output files
 
-# Explore the output files with a Jupyter Notebook
+The result file can be downloaded **TODO: HOW?**. It contains what you would expect from a BLAST output, except the alignments themselves, namely:
 
-## Install Jupyter
+- matching sequence identifiers
+- length
+- score
+- e-value, identity
+- number of gaps, strand, etc.
 
-See instructions [here](https://jupyter.org/install):
+These values are extracted from the regular BLAST output by **TODO FIX LINK** [a parser](). Here's an excerpt of a typical BLASTN output, with the extracted field names added between round brackets and suffixed with a colon:
 
-`pip install jupyter`
+```
+> (id1:)DRR001369.139710 (id2:)GEKBKKN08JJ5PQ length=(length:)777
+Length=777
 
-## Run Jupyter
+ Score = (score:)1376 bits ((length2:)745),  Expect = (e_value:)0.0
+ Identities = (identities:)745/745 (100%), (gaps:)Gaps = 0/745 (0%)
+ Strand=(strand:)Plus/Plus
+```
 
-`jupyter notebook`
+# Explore the distributed BLAST output
 
-## Load the notebook
+The BLAST output file can be explored with the [provided Jupyter Notebook]().
 
-Click on the `ipynb` file you can retrieve from ...
+To install and run Jupyter locally, see [here](https://jupyter.org/install):
+
+```
+pip install jupyter  # Install Jupyter
+jupyter notebook     # Start the Notebook, in the same directory as the result files (or in a parent directory)
+```
+
+When your browser shows the notebook, click to open the `ipynb` file and follow the instructions.
