@@ -1,2 +1,1 @@
-The BLAST output file can be explored with the provided Jupyter Notebook, [Explore BLAST output.ipynb]().**TODO ADD URL** 
-(Further instruction and details are in the notebook.)
+The BLAST output file can be explored with the provided [Jupyter Notebook](https://github.com/NCBI-Hackathons/Generating-a-Fungal-Index-for-the-SRA/blob/master/jupyter_notebook/explore_blast_output.ipynb) (further instruction and details are in the notebook.)
