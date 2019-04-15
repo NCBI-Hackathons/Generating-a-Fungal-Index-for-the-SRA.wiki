@@ -12,8 +12,6 @@ For the hackathon, we have only a subset of the SRA. The list of loaded accessio
 
 (access is public during the Hackathon)
 
-![(screenshot)](https://drive.google.com/file/d/1HENEPdaUAmEwWN1k3nMOaJk0huzHaF9Q/view?usp=sharing)
-
 ## Input
 
 - The web UI allows you to run BLAST searches (blastn, tblastn) on a subset of SRA as described above.
