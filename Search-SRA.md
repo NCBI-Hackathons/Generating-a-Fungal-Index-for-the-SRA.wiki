@@ -1,6 +1,6 @@
 # Overview
 
-The UI described below enables search of the SRA. BLAST will be executed on a network of distributed computers, to provide near-real time results.
+The web UI is a gateway to a compute system running BLAST on a network of thousands of computers, allowing multiple parallel queries to use the same resources efficiently.
 
 ## Hackathon Dataset
 
@@ -14,7 +14,6 @@ For the hackathon, we have only a subset of the SRA. The list of loaded accessio
 
 ## Input
 
-- The web UI is a gateway to the compute system which runs BLAST jobs on thousands of computers, allowing multiple parallel queries to use the same resources efficiently.
 - The web UI allows you to run BLAST searches (currently blastn and tblastn) on SRA data (currently the subset of SRA described above).
 - To use the web UI, access it via the link above. Explore the available batches, or submit your own using a "new batch" button. When creating a new batch, input a name for your run (there will be multiple batches running, so choose one that is descriptive for both you and other participants). Enter your query in FASTA format, and any additional Blast command line parameters you need (optional).
 
