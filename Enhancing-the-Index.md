@@ -52,3 +52,7 @@ Once defined, this function can be _applied_ to the dataframe and will appear as
 ```
 blast_output['custom_field'] = blast_output.apply(lambda x: custom_function(parameters), axis=1)
 ```
+
+## Data Resources
+* [SRAdb (SQLlite - 2.5GB download)](https://s3.amazonaws.com/starbuck1/sradb/SRAmetadb.sqlite.gz)
+* [BioSample (xml - 790MB download)](https://www.ncbi.nlm.nih.gov/public/)
