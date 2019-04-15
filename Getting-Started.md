@@ -1,5 +1,5 @@
 # Agenda
-1. Introductions
+1. Introduction
 1. Set up
 1. Walkthrough / Demo
     1. Searching the SRA
@@ -13,5 +13,5 @@
 There are a few things you'll want to set up on your machine to get started:
 * [Python](https://www.python.org/downloads/) (3.3 or greater; ideally 3.6 or greater) (you can manage different versions of Python easily with [pyenv](https://github.com/pyenv/pyenv/))
 * Install [Jupyter Notebook](https://jupyter.org/install)
-* Download the compressed SQLite3 database containing SRA metadata (*note: requires at least 40GB or more of free disk space). A local copy will be available during the event.
+* Download the compressed SQLite3 database containing SRA metadata (*note: requires at least 40 Gb or more of free disk space). A local copy will be available during the event.
 * Clone this Git repository : `git clone git@github.com:NCBI-Hackathons/Generating-a-Fungal-Index-for-the-SRA.git`
