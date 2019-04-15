@@ -4,7 +4,7 @@ The UI described below enables search of the SRA. BLAST will be executed on a ne
 
 ## Hackathon Dataset
 
-For the hackathon, we have only a subset of the SRA.  [describe]
+For the hackathon, we have only a subset of the SRA. The list of loaded accessions/runs is available in a [dataset.xlsx file in the repository](https://github.com/NCBI-Hackathons/Generating-a-Fungal-Index-for-the-SRA/blob/master/dataset.xlsx).
 
 # WebUI
 
