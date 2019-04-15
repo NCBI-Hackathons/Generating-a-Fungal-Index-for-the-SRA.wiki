@@ -17,7 +17,7 @@ It may be useful to enrich this index with metadata and/or related data.  For in
 
 * Metagenome SRR accession [string]
 * Contig name [string]
-* Assembly type [denovo, reference guided]
+* Assembly type [de novo, reference guided]
 * Median depth of coverage by reads of contig [int]
 * Length [int]
 * Covered length from hit [int]
@@ -27,14 +27,14 @@ It may be useful to enrich this index with metadata and/or related data.  For in
 * Species for reference-guided assembly [string]
 * Accession for subject in blastn [string]
 * NCBI taxonomy id for subject in blastn [string]
-* Percent idendity of blastn hit [float]
+* Percent identity of blastn hit [float]
 * Evalue of blastn hit [float]
 * Bit score of blastn hit [float]
 * Length of blastn hit [int]
 
 # Enriching the Index
 
-Adding additional metadata or related data to the index can provide useful scientific context to the search results.  It's possible to add fields to the index from SRA metadata, and/or via connection to other data sources. See the provided Jupyter notebook for details: [Explore BLAST output.ipynb]().**TODO ADD URL** 
+Adding additional metadata or related data to the index can provide useful scientific context to the search results.  It's possible to add fields to the index from SRA metadata, and/or via connection to other data sources. See [the provided Jupyter notebook](https://github.com/NCBI-Hackathons/Generating-a-Fungal-Index-for-the-SRA/blob/master/jupyter_notebook/explore_blast_output.ipynb) for details.
 
 ## Implementation guidance
 
