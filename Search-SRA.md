@@ -8,7 +8,8 @@ For the hackathon, we have only a subset of the SRA. The list of loaded accessio
 
 # WebUI
 
-**Web UI is available at https://find.bio/fair/** (access is public during the Hackathon).
+**Web UI is available at https://find.bio/fair/** 
+(access is public during the Hackathon)
 
 ## Input
 
