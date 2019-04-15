@@ -16,13 +16,15 @@ For the hackathon, we have only a subset of the SRA.  [describe]
 
 ## Output
 
-The result file can be downloaded **TODO: HOW?**. It contains what you would expect from a BLAST output, except the alignments themselves, namely:
+The result file can be downloaded by using the download button in the UI. It contains what you would expect from a BLAST output, except the alignments themselves, namely:
 
 - matching sequence identifiers
 - length
 - score
 - e-value, identity
 - number of gaps, strand, etc.
+
+The results file will be updated as the results come in, so you can start looking into your results without waiting for the entire job to finish. This should let you iterate faster.
 
 These values are extracted from the regular BLAST output by [a parser](https://github.com/NCBI-Hackathons/Generating-a-Fungal-Index-for-the-SRA/blob/master/blast_output_parser/blast_output_parser.py). Below, the extracted field names are between square brackets:
 
