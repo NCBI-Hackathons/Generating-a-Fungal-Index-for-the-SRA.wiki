@@ -17,3 +17,4 @@ There are a few things you'll want to set up on your machine to get started:
   * [SRAdb](https://s3.amazonaws.com/starbuck1/sradb/SRAmetadb.sqlite.gz) (SQLite3 - 2.5GB compressed, 40GB uncompressed)
   * [BioSample](https://www.ncbi.nlm.nih.gov/public/) (xml - 790MB download)
 * Clone this Git repository : `git clone git@github.com:NCBI-Hackathons/Generating-a-Fungal-Index-for-the-SRA.git`
+  * _Note:_ The repository contains files larger than the github imposed limit (100MB). In order to clone the repository you need to install [git-lfs](https://git-lfs.github.com/).
