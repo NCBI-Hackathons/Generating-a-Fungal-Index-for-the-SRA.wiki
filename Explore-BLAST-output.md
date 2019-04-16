@@ -1,1 +1,3 @@
 The BLAST output file can be explored with the provided [Jupyter Notebook](https://github.com/NCBI-Hackathons/Generating-a-Fungal-Index-for-the-SRA/blob/master/jupyter_notebook/explore_blast_output.ipynb) (further instructions and details are in the notebook.)
+
+* **Computation results on the [test datasets](https://github.com/NCBI-Hackathons/Generating-a-Fungal-Index-for-the-SRA/tree/master/data) are located [in the repository](https://github.com/NCBI-Hackathons/Generating-a-Fungal-Index-for-the-SRA/blob/master/data/results.gz).**
