@@ -7,7 +7,7 @@ The web UI is a gateway to a compute system running BLAST on a network of thousa
 For the hackathon, we have only a subset of the SRA: "WGS-Metagenomic Datasets with several 32-mers that match exactly to unique fungal sequences".
 
 * List of loaded accessions/runs: [dataset.xlsx](https://github.com/NCBI-Hackathons/Generating-a-Fungal-Index-for-the-SRA/blob/master/data/dataset.xlsx) *(note: two Excel sheets in the workbook)*
-* List of executed queries: ftp://ftp.ncbi.nlm.nih.gov/refseq/TargetedLoci/Fungi/fungi.ITS.fna.gz ([mirrored in the repository](https://github.com/NCBI-Hackathons/Generating-a-Fungal-Index-for-the-SRA/blob/master/data/fungi.ITS.fna.gz))
+* List of executed queries: ftp://ftp.ncbi.nlm.nih.gov/refseq/TargetedLoci/Fungi/fungi.ITS.fna.gz ([mirrored in the repository](https://github.com/NCBI-Hackathons/Generating-a-Fungal-Index-for-the-SRA/blob/master/data/fungi.ITS.fna.gz)). 10400 runs.
 
 # WebUI
 
