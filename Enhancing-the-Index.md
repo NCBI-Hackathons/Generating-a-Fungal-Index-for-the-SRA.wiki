@@ -56,3 +56,4 @@ blast_output['custom_field'] = blast_output.apply(lambda x: custom_function(para
 ## Metadata Resources
 * [SRAdb (SQLlite - 2.5GB download)](https://s3.amazonaws.com/starbuck1/sradb/SRAmetadb.sqlite.gz)
 * [BioSample (xml - 790MB download)](https://www.ncbi.nlm.nih.gov/public/)
+* [Ensembl (REST API)](http://rest.ensembl.org/)
